@@ -20,6 +20,7 @@ Le format hexadecimal se decompose ainsi:
   static const Color secondary=Color(0xFF8DFF6D);
   static const Color secondaryLight=Color(0xFF6ABD48);
   static const Color secondaryDark=Color(0xFF217102);
+  static const Color white=Color(0xFFFFFFFF);
 //===============Couleurs neutres============
 
   static const Color background=Color(0xFF98AFBA);
